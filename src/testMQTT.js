@@ -1,6 +1,6 @@
 import mqtt from "mqtt";
 
-const broker = "mqtt://broker.hivemq.com:8884/mqtt";
+const broker = "wss://broker.hivemq.com:8884/mqtt";
 const topic = "aegis/demo/a7f2c9e1/telemetry";
 
 const client = mqtt.connect(broker);
@@ -29,7 +29,7 @@ client.on("message", (topic, message) => {
         console.log("State:", telemetry.state);
         console.log("Uptime:", telemetry.uptimeMs, "ms");
 
-    } catch (error) {
+    } catch {
         console.log("Invalid telemetry packet");
     }
 });

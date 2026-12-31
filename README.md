@@ -1,5 +1,7 @@
 # AEGIS · Embedded Systems Reliability Lab
 
+**[Open the live demo](https://aegis-embedded-reliability-lab.vercel.app/)** · [Try the Fault Lab](https://aegis-embedded-reliability-lab.vercel.app/#/fault-lab) · [Run the 11 verification tests](https://aegis-embedded-reliability-lab.vercel.app/#/verification)
+
 **What should a controller do when the temperature returns to normal after overheating?** AEGIS lets you trigger a fault, watch the controller enter safe mode, and verify that it waits for a valid reset before resuming normal operation.
 
 The React console runs with either a local simulator or a Wokwi ESP32 publishing telemetry over MQTT. Demo mode works without a physical board or a running broker.
